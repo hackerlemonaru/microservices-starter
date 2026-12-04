@@ -19,3 +19,10 @@
 "src/backend-services/schedule/**/*.{js,ts}":
   - make validate-schedule
 
+"src/client-services/authorization-form/**/*.{js,jsx,ts,tsx,pcss}":
+  - make validate-authorization-form
+
+"src/client-services/dashboard/**/*.{js,jsx,ts,tsx,pcss}":
+  - make validate-dashboard
+
+"src/client-services/main/**/*.{js,jsx,ts,tsx,pcss}":
