@@ -6,3 +6,10 @@
 
 "src/backend-services/authorization/**/*.{js,ts}":
   - make validate-authorization
+
+"src/backend-services/email/**/*.{js,ts}":
+  - make validate-email
+
+"src/backend-services/users/**/*.{js,ts}":
+  - make validate-users
+
