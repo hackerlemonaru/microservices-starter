@@ -13,3 +13,9 @@
 "src/backend-services/users/**/*.{js,ts}":
   - make validate-users
 
+"src/backend-services/appointments/**/*.{js,ts}":
+  - make validate-appointments
+
+"src/backend-services/schedule/**/*.{js,ts}":
+  - make validate-schedule
+
