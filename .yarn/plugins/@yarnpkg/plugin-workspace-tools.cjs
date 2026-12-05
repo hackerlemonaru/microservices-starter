@@ -12,3 +12,8 @@ var plugin=(()=>{var Cr=Object.create,ge=Object.defineProperty,wr=Object.defineP
  * Licensed under the MIT License.
  */
 /*!
+ * is-number <https://github.com/jonschlinkert/is-number>
+ *
+ * Copyright (c) 2014-present, Jon Schlinkert.
+ * Released under the MIT License.
+ */
