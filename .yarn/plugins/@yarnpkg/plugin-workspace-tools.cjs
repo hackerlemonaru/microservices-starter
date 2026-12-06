@@ -25,3 +25,4 @@ var plugin=(()=>{var Cr=Object.create,ge=Object.defineProperty,wr=Object.defineP
  */
 return plugin;
 }
+};
