@@ -17,3 +17,11 @@ var plugin=(()=>{var Cr=Object.create,ge=Object.defineProperty,wr=Object.defineP
  * Copyright (c) 2014-present, Jon Schlinkert.
  * Released under the MIT License.
  */
+/*!
+ * to-regex-range <https://github.com/micromatch/to-regex-range>
+ *
+ * Copyright (c) 2015-present, Jon Schlinkert.
+ * Released under the MIT License.
+ */
+return plugin;
+}
