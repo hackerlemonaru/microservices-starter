@@ -100,3 +100,8 @@ attempted value: ${s}
 `:"";return o?g+=`@IF EXIST ${o} (\r
   ${o} ${l} ${n} ${u}%*\r
 ) ELSE (\r
+  @SETLOCAL\r
+  @SET PATHEXT=%PATHEXT:;.JS;=;%\r
+  ${a} ${l} ${n} ${u}%*\r
+)\r
+`:g+=`@${a} ${l} ${n} ${u}%*\r
