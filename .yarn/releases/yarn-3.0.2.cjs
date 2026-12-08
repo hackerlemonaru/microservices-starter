@@ -228,3 +228,11 @@ ${e.map(r=>`
 `:u?a+=`${this.format(r).header(`${this.binaryLabel}`)}
 `:a+=`${this.format(r).header(`${this.binaryVersion}`)}
 `,a+=`  ${this.format(r).bold(n)}${this.binaryName} <command>
+`):a+=`${this.format(r).bold(n)}${this.binaryName} <command>
+`;for(let f of c){let h=l.get(f).slice().sort((m,I)=>m.usage.localeCompare(I.usage,"en",{usage:"sort",caseFirst:"upper"})),p=f!==null?f.trim():"General commands";a+=`
+`,a+=`${this.format(r).header(`${p}`)}
+`;for(let{commandClass:m,usage:I}of h){let y=m.usage.description||"undocumented";a+=`
+`,a+=`  ${this.format(r).bold(I)}
+`,a+=`    ${An(y,{format:this.format(r),paragraphs:!1})}`}}a+=`
+`,a+=An("You can also print more details about any of these commands by calling them with the `-h,--help` flag right after the command name.",{format:this.format(r),paragraphs:!0})}return a}error(e,r){var i,{colored:n,command:s=(i=e[GT])!==null&&i!==void 0?i:null}=r===void 0?{}:r;e instanceof Error||(e=new Error(`Execution failed with a non-error rejection (rejected value: ${JSON.stringify(e)})`));let o="",a=e.name.replace(/([a-z])([A-Z])/g,"$1 $2");a==="Error"&&(a="Internal Error"),o+=`${this.format(n).error(a)}: ${e.message}
+`;let l=e.clipanion;return typeof l!="undefined"?l.type==="usage"&&(o+=`
