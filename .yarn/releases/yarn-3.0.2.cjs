@@ -501,3 +501,17 @@ Required package: ${Z}${Z!==fe?` (via "${fe}")`:""}
 Required by: ${Ie}
 `,{request:fe,issuer:Ie,dependencyName:Z});else{let Xt=re(Z,ae);Xt.every(_i=>F(_i))?mt=Pr(qt.MISSING_PEER_DEPENDENCY,`${ae.name} tried to access ${Z} (a peer dependency) but it isn't provided by your application; this makes the require call ambiguous and unsound.
 
+Required package: ${Z}${Z!==fe?` (via "${fe}")`:""}
+Required by: ${ae.name}@${ae.reference} (via ${Ie})
+${Xt.map(_i=>`Ancestor breaking the chain: ${_i.name}@${_i.reference}
+`).join("")}
+`,{request:fe,issuer:Ie,issuerLocator:Object.assign({},ae),dependencyName:Z,brokenAncestors:Xt}):mt=Pr(qt.MISSING_PEER_DEPENDENCY,`${ae.name} tried to access ${Z} (a peer dependency) but it isn't provided by its ancestors; this makes the require call ambiguous and unsound.
+
+Required package: ${Z}${Z!==fe?` (via "${fe}")`:""}
+Required by: ${ae.name}@${ae.reference} (via ${Ie})
+
+${Xt.map(_i=>`Ancestor breaking the chain: ${_i.name}@${_i.reference}
+`).join("")}
+`,{request:fe,issuer:Ie,issuerLocator:Object.assign({},ae),dependencyName:Z,brokenAncestors:Xt})}else Be===void 0&&(!Se&&s(ie)?F(ae)?mt=Pr(qt.UNDECLARED_DEPENDENCY,`Your application tried to access ${Z}. While this module is usually interpreted as a Node builtin, your resolver is running inside a non-Node resolution context where such builtins are ignored. Since ${Z} isn't otherwise declared in your dependencies, this makes the require call ambiguous and unsound.
+
+Required package: ${Z}${Z!==fe?` (via "${fe}")`:""}
