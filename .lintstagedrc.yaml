@@ -22,3 +22,10 @@
 "src/client-services/authorization-form/**/*.{js,jsx,ts,tsx,pcss}":
   - make validate-authorization-form
 
+"src/client-services/dashboard/**/*.{js,jsx,ts,tsx,pcss}":
+  - make validate-dashboard
+
+"src/client-services/main/**/*.{js,jsx,ts,tsx,pcss}":
+  - make validate-main
+
+"src/client-services/settings/**/*.{js,jsx,ts,tsx,pcss}":
