@@ -143,3 +143,10 @@ if (Test-Path ${o}) {
   }
   $ret=$LASTEXITCODE
 } else {
+  # Support pipeline input
+  if ($MyInvocation.ExpectingInput) {
+    $input | & ${s} ${l} ${i} ${f}$args
+  } else {
+    & ${s} ${l} ${i} ${f}$args
+  }
+  $ret=$LASTEXITCODE
