@@ -220,3 +220,16 @@ ${e.map(r=>`
 `,a+=`
 `,a+=An(c,{format:this.format(r),paragraphs:!0})),u.length>0){a+=`
 `,a+=`${this.format(r).header("Examples")}
+`;for(let[h,p]of u)a+=`
+`,a+=An(h,{format:this.format(r),paragraphs:!1}),a+=`${p.replace(/^/m,`  ${this.format(r).bold(n)}`).replace(/\$0/g,this.binaryName)}
+`}}else{let{usage:l}=this.getUsageByRegistration(o);a+=`${this.format(r).bold(n)}${l}
+`}else{let l=new Map;for(let[f,{index:h}]of this.registrations.entries()){if(typeof f.usage=="undefined")continue;let p=typeof f.usage.category!="undefined"?An(f.usage.category,{format:this.format(r),paragraphs:!1}):null,m=l.get(p);typeof m=="undefined"&&l.set(p,m=[]);let{usage:I}=this.getUsageByIndex(h);m.push({commandClass:f,usage:I})}let c=Array.from(l.keys()).sort((f,h)=>f===null?-1:h===null?1:f.localeCompare(h,"en",{usage:"sort",caseFirst:"upper"})),u=typeof this.binaryLabel!="undefined",g=typeof this.binaryVersion!="undefined";u||g?(u&&g?a+=`${this.format(r).header(`${this.binaryLabel} - ${this.binaryVersion}`)}
+
+`:u?a+=`${this.format(r).header(`${this.binaryLabel}`)}
+`:a+=`${this.format(r).header(`${this.binaryVersion}`)}
+`,a+=`  ${this.format(r).bold(n)}${this.binaryName} <command>
+`):a+=`${this.format(r).bold(n)}${this.binaryName} <command>
+`;for(let f of c){let h=l.get(f).slice().sort((m,I)=>m.usage.localeCompare(I.usage,"en",{usage:"sort",caseFirst:"upper"})),p=f!==null?f.trim():"General commands";a+=`
+`,a+=`${this.format(r).header(`${p}`)}
+`;for(let{commandClass:m,usage:I}of h){let y=m.usage.description||"undocumented";a+=`
+`,a+=`  ${this.format(r).bold(I)}
