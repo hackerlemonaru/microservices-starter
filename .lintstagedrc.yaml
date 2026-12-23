@@ -32,3 +32,4 @@
   - make validate-settings
 
 "src/client-services/calendar/**/*.{js,jsx,ts,tsx,pcss}":
+  - make validate-calendar
