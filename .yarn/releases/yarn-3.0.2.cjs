@@ -184,3 +184,11 @@ ${this.candidates.map(({usage:n})=>`$ ${n}`).join(`
 $ ${i}
 ${EQ(e)}`}else this.message=`Command not found; did you mean one of:
 
+${this.candidates.map(({usage:i},n)=>`${`${n}.`.padStart(4)} ${i}`).join(`
+`)}
+
+${EQ(e)}`}},yQ=class extends Error{constructor(e,r){super();this.input=e,this.usages=r,this.clipanion={type:"none"},this.name="AmbiguousSyntaxError",this.message=`Cannot find which to pick amongst the following alternatives:
+
+${this.usages.map((i,n)=>`${`${n}.`.padStart(4)} ${i}`).join(`
+`)}
+
