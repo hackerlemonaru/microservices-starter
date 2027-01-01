@@ -503,3 +503,12 @@ Required by: ${Ie}
 
 Required package: ${Z}${Z!==fe?` (via "${fe}")`:""}
 Required by: ${ae.name}@${ae.reference} (via ${Ie})
+${Xt.map(_i=>`Ancestor breaking the chain: ${_i.name}@${_i.reference}
+`).join("")}
+`,{request:fe,issuer:Ie,issuerLocator:Object.assign({},ae),dependencyName:Z,brokenAncestors:Xt}):mt=Pr(qt.MISSING_PEER_DEPENDENCY,`${ae.name} tried to access ${Z} (a peer dependency) but it isn't provided by its ancestors; this makes the require call ambiguous and unsound.
+
+Required package: ${Z}${Z!==fe?` (via "${fe}")`:""}
+Required by: ${ae.name}@${ae.reference} (via ${Ie})
+
+${Xt.map(_i=>`Ancestor breaking the chain: ${_i.name}@${_i.reference}
+`).join("")}
